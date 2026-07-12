@@ -1,0 +1,54 @@
+@import url("https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css");
+
+
+/* Make all main content RTL */
+.home,
+.post,
+.page,
+.blog,
+.subscribe,
+.not-found {
+  direction: rtl;
+  text-align: right;
+  unicode-bidi: embed;
+}
+/* If lists or paragraphs still look LTR, force them */
+.home p,
+.post p,
+.page p,
+.blog p,
+.subscribe p,
+.not-found p,
+.home li,
+.post li,
+.page li,
+.blog li {
+  direction: rtl;
+  text-align: right;
+}
+
+.post h1+p {
+  direction: ltr;
+}
+
+/* This root is part of the original theme  */
+:root {
+    --width: 720px;
+    --font-main: Verdana, sans-serif;
+    --font-secondary: Verdana, sans-serif;
+    --font-scale: 1em;
+    --background-color: #fff;
+    --heading-color: #222;
+    --text-color: #444;
+    --link-color: #3273dc;
+    --visited-color:  #8b6fcb;
+    --code-background-color: #f2f2f2;
+    --code-color: #222;
+    --blockquote-color: #222;
+}
+
+/* Place this after the original themes :root tag so the vazrimat font is applied  */
+:root {
+  --font-main: Vazirmatn, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-secondary: Vazirmatn, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
